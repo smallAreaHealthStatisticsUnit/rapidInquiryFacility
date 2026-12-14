@@ -45,7 +45,7 @@
     "mapshaper": "^0.3.43",
     "morgan": "^1.11.0",
     "msnodesqlv8": "^0.6.12",
-    "mssql": "^4.3.9",
+    "mssql": "^12.8.4",
     "mutexjs": "^1.2.0",
     "node-uuid": "^1.4.8",
     "object-sizeof": "^1.6.1",
